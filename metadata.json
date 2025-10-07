@@ -1,0 +1,5 @@
+{
+  "name": "Corretor de Texto Inteligente",
+  "description": "Uma ferramenta para corrigir, limpar e analisar textos usando IA. Adicione pontuação, organize parágrafos, remova caracteres indesejados e conte palavras e caracteres em tempo real.",
+  "requestFramePermissions": []
+}
